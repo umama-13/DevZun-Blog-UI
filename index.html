@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevZun Blog - Full Layout</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">DevZun <span>Blog</span></div>
+<div class="hamburger" id="hamburger">
+<div></div>
+<div></div>
+<div></div>
+</div>
+<ul class="nav-links" id="navLinks">
+<li><a href="#">Home</a></li>
+<li><a href="#">Featured</a></li>
+<li><a href="#">Latest</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Tutorials</a></li>
+<li><a href="#">Videos</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Welcome to DevZun Blog</h1>
+<p>Clean • Minimal • Developer Touch • Pure Black & White Theme</p>
+<button>Explore Now</button>
+</section>
+
+<div class="main-content">
+<div class="main-left" style="flex:1;">
+
+<section class="section">
+<h1>🔥 Featured Posts</h1>
+<div class="featured-grid">
+<script>
+const featuredTexts = [
+"Learn the basics of responsive web design with this complete guide.",
+"Top 10 CSS tricks to enhance your website's visuals instantly.",
+"Understanding JavaScript closures: a simple approach.",
+"10 tips to optimize your React components for performance.",
+"Beginner's guide to HTML semantic tags for better SEO.",
+"How to implement dark mode toggle using pure JavaScript.",
+"Master Flexbox layout in 10 minutes with practical examples.",
+"Guide to CSS Grid: Creating modern web layouts easily.",
+"Responsive images: Techniques for faster loading times.",
+"Best practices for writing clean, maintainable CSS.",
+"Understanding the event loop in JavaScript for beginners.",
+"Learn accessibility in web design: ARIA roles explained.",
+"Build a simple todo app with vanilla JavaScript.",
+"Top free resources for web developers to boost skills."
+];
+for(let i=0;i<14;i++){
+document.write(`
+<div class="card">
+<img src="https://picsum.photos/300/300?random=${i+1}" alt="">
+<h3>${featuredTexts[i]}</h3>
+</div>`);
+}
+</script>
+</div>
+</section>
+
+<section class="section">
+<h1>📝 Latest Posts</h1>
+<div class="latest-grid">
+<script>
+const latestTexts = [
+"Learn modern JavaScript ES6+ features in detail.",
+"Understanding CSS variables and how to use them.",
+"Beginner's guide to building websites with HTML5.",
+"Top React hooks every developer should know.",
+"How to create responsive navbars using Flexbox.",
+"CSS animations: Adding life to your web pages.",
+"JavaScript DOM manipulation made easy.",
+"Guide to CSS pseudo-classes for better styling.",
+"Tips for optimizing images for web performance.",
+"Building reusable components in React.",
+"Mastering CSS transitions and transformations.",
+"JavaScript promises explained with examples.",
+"Top VSCode extensions for web developers.",
+"Accessibility tips for creating inclusive websites."
+];
+for(let i=0;i<14;i++){
+document.write(`
+<div class="card">
+<img src="https://picsum.photos/300/300?random=${i+20}" alt="">
+<h3>${latestTexts[i]}</h3>
+</div>`);
+}
+</script>
+</div>
+</section>
+
+<section class="section">
+<h1>📘 Tutorials</h1>
+<div class="tutorial-grid">
+<script>
+const tutorialTexts = [
+"Step-by-step guide to create your first HTML page.",
+"CSS Grid tutorial for modern web layouts.",
+"Learn Flexbox from scratch with examples.",
+"JavaScript basics: Variables, functions, loops.",
+"React tutorial: Build your first component.",
+"How to style buttons and forms in CSS.",
+"Responsive images and media queries explained.",
+"DOM manipulation tutorial for beginners.",
+"CSS animations: Create smooth transitions.",
+"JavaScript event handling made simple."
+];
+for(let i=0;i<10;i++){
+document.write(`
+<div class="card">
+<img src="https://picsum.photos/250/250?random=${i+60}" alt="">
+<h3>${tutorialTexts[i]}</h3>
+</div>`);
+}
+</script>
+</div>
+</section>
+
+<section class="section">
+<h1>📸 Gallery</h1>
+<div class="gallery-grid">
+<script>
+const galleryTexts = [
+"Modern web UI inspiration",
+"Creative CSS card designs",
+"Minimalist blog layouts",
+"Responsive grid examples",
+"Dark mode website concepts",
+"Portfolio design ideas",
+"Photography web showcase",
+"Illustration gallery layout",
+"E-commerce product cards",
+"Web app interface mockups"
+];
+for(let i=0;i<10;i++){
+document.write(`
+<div class="card">
+<img src="https://picsum.photos/150/150?random=${i+40}" alt="">
+<p>${galleryTexts[i]}</p>
+</div>`);
+}
+</script>
+</div>
+</section>
+
+<section class="section">
+<h1>🎬 Video Tutorials</h1>
+<div class="video-grid">
+<div class="video-card">
+<iframe src="https://www.youtube.com/embed/Ke90Tje7VS0" allowfullscreen></iframe>
+<p>React Tutorial</p>
+</div>
+<div class="video-card">
+<iframe src="https://www.youtube.com/embed/W6NZfCO5SIk" allowfullscreen></iframe>
+<p>JavaScript Basics</p>
+</div>
+<div class="video-card">
+<iframe src="https://www.youtube.com/embed/1Rs2ND1ryYc" allowfullscreen></iframe>
+<p>CSS Flexbox</p>
+</div>
+<div class="video-card">
+<iframe src="https://www.youtube.com/embed/UB1O30fR-EE" allowfullscreen></iframe>
+<p>HTML Full Guide</p>
+</div>
+<div class="video-card">
+<iframe src="https://www.youtube.com/embed/PkZNo7MFNFg" allowfullscreen></iframe>
+<p>JS Crash Course</p>
+</div>
+<div class="video-card">
+<iframe src="https://www.youtube.com/embed/FRtIHyUj6rA" allowfullscreen></iframe>
+<p>Responsive Web Design</p>
+</div>
+</div>
+</section>
+
+</div>
+
+<div class="sidebar">
+<section class="newsletter">
+<h3>Subscribe to Newsletter</h3>
+<input type="email" placeholder="Enter your email">
+<button>Subscribe</button>
+</section>
+
+<section class="categories">
+<h3>Categories</h3>
+<ul>
+<li><a href="#">Web Development</a></li>
+<li><a href="#">JavaScript</a></li>
+<li><a href="#">CSS</a></li>
+<li><a href="#">React</a></li>
+<li><a href="#">HTML</a></li>
+</ul>
+</section>
+</div>
+
+</div>
+
+<footer>
+<div class="footer-container">
+<div class="footer-section">
+<h3>About DevZun</h3>
+<p>DevZun Blog brings you the latest trends in web design, development tutorials, and coding insights.</p>
+</div>
+<div class="footer-section">
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#">Featured</a></li>
+<li><a href="#">Latest</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Tutorials</a></li>
+<li><a href="#">Videos</a></li>
+</ul>
+</div>
+<div class="footer-section">
+<h3>Contact</h3>
+<p>Email: info@devzun.com</p>
+<p>Phone: +123 456 7890</p>
+</div>
+</div>
+<p class="footer-bottom">© 2025 DevZun. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
